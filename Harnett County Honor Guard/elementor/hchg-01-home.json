@@ -1,0 +1,1419 @@
+{
+ "version": "0.4",
+ "title": "HCHG — Home",
+ "type": "page",
+ "content": [
+  {
+   "id": "d8003a1",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-header-wrap",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "b0d2b3e",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "15f256d",
+       "elType": "widget",
+       "settings": {
+        "html": "<!-- ============ HCHG HEADER — edit link text/URLs below ============ -->\n<header class=\"hchg-header\" id=\"hchg-header\">\n  <div class=\"hchg-header__inner\">\n    <a class=\"hchg-brand\" href=\"/\" aria-label=\"Harnett County Honor Guard home\">\n      <span class=\"hchg-brand__mark\"><svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<polygon points=\"50,3 83,17 97,50 83,83 50,97 17,83 3,50 17,17\" fill=\"#17171b\" stroke=\"#c9a227\" stroke-width=\"3.5\"/>\n<polygon points=\"50,11 77,22.5 88.5,50 77,77.5 50,89 23,77.5 11.5,50 23,22.5\" fill=\"none\" stroke=\"#a5232b\" stroke-width=\"1.6\"/>\n<path d=\"M50 28l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L50 61.4l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z\" fill=\"#c9a227\"/>\n<path d=\"M50 63v18\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n<path d=\"M42 74h16\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span>\n      <span class=\"hchg-brand__text\"><strong>Harnett County</strong><span>Honor Guard</span></span>\n    </a>\n    <nav class=\"hchg-nav\" aria-label=\"Primary\">\n      <a href=\"/\" aria-current=\"page\">Home</a>\n      <a href=\"/ceremonial-detail/\">Ceremonial Detail</a>\n      <a href=\"/our-legacy/\">Our Legacy</a>\n      <a href=\"/request-honors/\">Request Honors</a>\n      <a href=\"/contact/\">Contact</a>\n      <a class=\"hchg-btn hchg-btn--primary\" href=\"/request-honors/\">Request the Guard</a>\n    </nav>\n    <div class=\"hchg-header__actions\">\n      <button class=\"hchg-theme-toggle\" data-theme-toggle aria-label=\"Switch color theme\"></button>\n      <button class=\"hchg-nav-toggle\" aria-label=\"Open menu\" aria-expanded=\"false\">\n        <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M3 6h18M3 12h18M3 18h18\"/></svg>\n      </button>\n    </div>\n  </div>\n</header>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f6de644",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-hero",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://REPLACE-WITH-YOUR-SITE.com/wp-content/uploads/hchg/hero.jpg",
+     "id": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_overlay_background": "gradient",
+    "background_overlay_color": "#0A0A0C",
+    "background_overlay_color_b": "#0A0A0C",
+    "background_overlay_color_stop": {
+     "unit": "%",
+     "size": 0
+    },
+    "background_overlay_color_b_stop": {
+     "unit": "%",
+     "size": 100
+    },
+    "background_overlay_gradient_type": "linear",
+    "background_overlay_gradient_angle": {
+     "unit": "deg",
+     "size": 180
+    },
+    "background_overlay_opacity": {
+     "unit": "px",
+     "size": 0.75
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 100
+    },
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "180",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "3415405",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "dd60d8f",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Fire &amp; EMS Ceremonial Detail &middot; Est. 2004</p>",
+        "_css_classes": "hchg-eyebrow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5d53c99",
+       "elType": "widget",
+       "settings": {
+        "title": "Rendering Final Honors With <em>Precision, Dignity,</em> and Unwavering Respect.",
+        "header_size": "h1",
+        "_css_classes": "hchg-hero-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "901ce21",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>A standing ceremonial detail of Harnett County’s fire and EMS community — presenting the colors, folding the flag, and standing the final watch for those who served so others might live.</p>",
+        "_css_classes": "hchg-hero-lead"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5704788",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "97f80fe",
+         "elType": "column",
+         "settings": {
+          "_column_size": 100,
+          "_inline_size": null,
+          "_css_classes": "hchg-btn-row"
+         },
+         "elements": [
+          {
+           "id": "a2c6854",
+           "elType": "widget",
+           "settings": {
+            "text": "Request the Honor Guard",
+            "link": {
+             "url": "/request-honors/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_css_classes": "hchg-btn-gold"
+           },
+           "elements": [],
+           "widgetType": "button"
+          },
+          {
+           "id": "f59b2f5",
+           "elType": "widget",
+           "settings": {
+            "text": "View Ceremonial Services",
+            "link": {
+             "url": "/ceremonial-detail/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_css_classes": "hchg-btn-ghost"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "9f731e4",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "structure": "20",
+    "gap": "extended",
+    "_css_classes": "hchg-band",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1947abd",
+     "elType": "column",
+     "settings": {
+      "_column_size": 58,
+      "_inline_size": 58
+     },
+     "elements": [
+      {
+       "id": "7e1cd31",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Our Charge</p>",
+        "_css_classes": "hchg-eyebrow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "52052ac",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>We stand so that no member of the service passes <em>without the honors they have earned.</em></p>",
+        "_css_classes": "hchg-mission-lead"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "ca7d6b6",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Founded in 2004, the Harnett County Honor Guard is a volunteer ceremonial unit drawn from the county’s career and volunteer fire departments and EMS agencies. Our members train to exacting standards in flag detail, color guard drill, and memorial protocol — rendering the last full measure of respect at line-of-duty deaths, retirements, dedications, and community observances.</p>",
+        "_css_classes": "hchg-body"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d33c250",
+     "elType": "column",
+     "settings": {
+      "_column_size": 42,
+      "_inline_size": 42
+     },
+     "elements": [
+      {
+       "id": "7ebb5be",
+       "elType": "widget",
+       "settings": {
+        "editor": "<blockquote><p>“So that others may live, they gave their all — and so we stand the watch, that their service is never forgotten.”</p><cite>The Honor Guard Creed</cite></blockquote>",
+        "_css_classes": "hchg-pledge"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "daebdf7",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-services",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "871673b",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "7fdab06",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Ceremonial Capabilities</p>",
+        "_css_classes": "hchg-eyebrow hchg-eyebrow--center",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "08e44f5",
+       "elType": "widget",
+       "settings": {
+        "title": "The Full Measure of Honors",
+        "header_size": "h2",
+        "_css_classes": "hchg-h2",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "a95796a",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>From the presentation of colors to the ringing of the last alarm, every element of our detail follows established fire-service and national protocol.</p>",
+        "_css_classes": "hchg-section-lead",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "cd54243",
+       "elType": "widget",
+       "settings": {
+        "space": {
+         "unit": "px",
+         "size": 48
+        }
+       },
+       "elements": [],
+       "widgetType": "spacer"
+      },
+      {
+       "id": "08a89db",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "structure": "30",
+        "gap": "extended"
+       },
+       "elements": [
+        {
+         "id": "e52e247",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": 33.33,
+          "_css_classes": "hchg-card"
+         },
+         "elements": [
+          {
+           "id": "37f2678",
+           "elType": "widget",
+           "settings": {
+            "html": "<span class=\"hchg-card__num\">01</span><span class=\"hchg-card__icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 22V4M4 4l11-2v11l-11 2\"/><path d=\"M4 6l11-2M15 4l4 1v8l-4-1\"/></svg></span>",
+            "_css_classes": "hchg-card__top"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "dd4bdd5",
+           "elType": "widget",
+           "settings": {
+            "title": "Color Guard &amp; Presentation of Colors",
+            "header_size": "h3",
+            "_css_classes": "hchg-card__title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "9d6417b",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Formal advance and posting of the national and departmental colors for ceremonies, dedications, and public observances, executed to drill standard.</p>",
+            "_css_classes": "hchg-card__body"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "9b0523e",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": 33.33,
+          "_css_classes": "hchg-card"
+         },
+         "elements": [
+          {
+           "id": "b9e3d69",
+           "elType": "widget",
+           "settings": {
+            "html": "<span class=\"hchg-card__num\">02</span><span class=\"hchg-card__icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 5h18l-3 6H6z\"/><path d=\"M6 11l1.5 8h9L18 11\"/><path d=\"M12 5V3\"/></svg></span>",
+            "_css_classes": "hchg-card__top"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "ddebd6e",
+           "elType": "widget",
+           "settings": {
+            "title": "Flag Folding &amp; Presentation",
+            "header_size": "h3",
+            "_css_classes": "hchg-card__title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "1fd746f",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>The ceremonial folding of the interment flag into its thirteen folds and its presentation to the next of kin on behalf of a grateful service and nation.</p>",
+            "_css_classes": "hchg-card__body"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "07d3032",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": 33.33,
+          "_css_classes": "hchg-card"
+         },
+         "elements": [
+          {
+           "id": "d64a92f",
+           "elType": "widget",
+           "settings": {
+            "html": "<span class=\"hchg-card__num\">03</span><span class=\"hchg-card__icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a5 5 0 0 1 5 5v4l2 3H5l2-3V8a5 5 0 0 1 5-5z\"/><path d=\"M10 18a2 2 0 0 0 4 0\"/></svg></span>",
+            "_css_classes": "hchg-card__top"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "b8d0fce",
+           "elType": "widget",
+           "settings": {
+            "title": "Ringing of the Bell &amp; Last Alarm",
+            "header_size": "h3",
+            "_css_classes": "hchg-card__title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "26c497a",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>The traditional three-fives struck upon the ceremonial bell — the fire service’s final signal that a member has answered their last alarm and returned to quarters.</p>",
+            "_css_classes": "hchg-card__body"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "90f619c",
+       "elType": "widget",
+       "settings": {
+        "space": {
+         "unit": "px",
+         "size": 24
+        }
+       },
+       "elements": [],
+       "widgetType": "spacer"
+      },
+      {
+       "id": "85e6b27",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "structure": "30",
+        "gap": "extended"
+       },
+       "elements": [
+        {
+         "id": "024332d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": 33.33,
+          "_css_classes": "hchg-card"
+         },
+         "elements": [
+          {
+           "id": "b539d13",
+           "elType": "widget",
+           "settings": {
+            "html": "<span class=\"hchg-card__num\">04</span><span class=\"hchg-card__icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M6 21v-2a6 6 0 0 1 12 0v2\"/></svg></span>",
+            "_css_classes": "hchg-card__top"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "cc89124",
+           "elType": "widget",
+           "settings": {
+            "title": "Casket Watch &amp; Standing Vigil",
+            "header_size": "h3",
+            "_css_classes": "hchg-card__title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "8e743f5",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>A continuous honor watch posted in Class A uniform during viewing and services — ensuring the fallen are never left unattended before final rest.</p>",
+            "_css_classes": "hchg-card__body"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "75b1d6b",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": 33.33,
+          "_css_classes": "hchg-card"
+         },
+         "elements": [
+          {
+           "id": "136be70",
+           "elType": "widget",
+           "settings": {
+            "html": "<span class=\"hchg-card__num\">05</span><span class=\"hchg-card__icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4v16M4 4h16l-3 4 3 4H4\"/></svg></span>",
+            "_css_classes": "hchg-card__top"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "526a8a0",
+           "elType": "widget",
+           "settings": {
+            "title": "Line-of-Duty &amp; LODD Response",
+            "header_size": "h3",
+            "_css_classes": "hchg-card__title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "692cc4b",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Coordinated formal-service response for line-of-duty deaths — pallbearer detail, badge shrouding, apparatus caisson, and full ceremonial protocol.</p>",
+            "_css_classes": "hchg-card__body"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "7e5989f",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": 33.33,
+          "_css_classes": "hchg-card"
+         },
+         "elements": [
+          {
+           "id": "8719791",
+           "elType": "widget",
+           "settings": {
+            "html": "<span class=\"hchg-card__num\">06</span><span class=\"hchg-card__icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2v20M6 5l6-3 6 3M6 5v6a6 6 0 0 0 12 0V5\"/></svg></span>",
+            "_css_classes": "hchg-card__top"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "f72f740",
+           "elType": "widget",
+           "settings": {
+            "title": "Retirements &amp; Community Honors",
+            "header_size": "h3",
+            "_css_classes": "hchg-card__title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "b8c192f",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Ceremonial recognition for retiring members, station dedications, memorial services, parades, and civic events that call for a dignified formal presence.</p>",
+            "_css_classes": "hchg-card__body"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "21e1267",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "structure": "20",
+    "gap": "extended",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "095b43c",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": 50
+     },
+     "elements": [
+      {
+       "id": "34a1c03",
+       "elType": "widget",
+       "settings": {
+        "html": "<figure class=\"hchg-figure\"><img src=\"https://REPLACE-WITH-YOUR-SITE.com/wp-content/uploads/hchg/flag-fold.jpg\" alt=\"\" loading=\"lazy\" /><figcaption class=\"hchg-badge\">Thirteen Folds &middot; One Nation</figcaption></figure>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "772febf",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": 50
+     },
+     "elements": [
+      {
+       "id": "36fb2df",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>The Interment Flag</p>",
+        "_css_classes": "hchg-eyebrow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "174d4d4",
+       "elType": "widget",
+       "settings": {
+        "title": "Every Fold Carries Meaning",
+        "header_size": "h2",
+        "_css_classes": "hchg-h2"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "c4267c9",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>The folding of the flag is the most solemn act our detail performs. Each of the thirteen folds honors a principle — from liberty and eternity to a tribute to the departed. The final triangle, bearing only the field of stars, is placed into the hands of the family.</p>",
+        "_css_classes": "hchg-body"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "10665c7",
+       "elType": "widget",
+       "settings": {
+        "icon_list": [
+         {
+          "text": "Executed to national flag-code protocol",
+          "_id": "14a70a2",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "text": "White-glove precision, Class A dress uniform",
+          "_id": "45be593",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "text": "Formal presentation to next of kin",
+          "_id": "2cf84f7",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "",
+           "is_external": "",
+           "nofollow": ""
+          }
+         }
+        ],
+        "_css_classes": "hchg-check-list"
+       },
+       "elements": [],
+       "widgetType": "icon-list"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "fef5c7f",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "structure": "40",
+    "_css_classes": "hchg-stats",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://REPLACE-WITH-YOUR-SITE.com/wp-content/uploads/hchg/texture.jpg",
+     "id": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_attachment": "fixed",
+    "background_overlay_background": "classic",
+    "background_overlay_color": "#0A0A0C",
+    "background_overlay_opacity": {
+     "unit": "px",
+     "size": 0.78
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c379877",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25
+     },
+     "elements": [
+      {
+       "id": "32a7b34",
+       "elType": "widget",
+       "settings": {
+        "html": "<div class=\"hchg-stat__num\"><span data-count=\"2004\" data-suffix=\"\">0</span></div><div class=\"hchg-stat__label\">Standing the Watch Since</div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5324ecf",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25
+     },
+     "elements": [
+      {
+       "id": "510e893",
+       "elType": "widget",
+       "settings": {
+        "html": "<div class=\"hchg-stat__num\"><span data-count=\"400\" data-suffix=\"+\">0</span></div><div class=\"hchg-stat__label\">Honors Rendered</div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "3977a94",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25
+     },
+     "elements": [
+      {
+       "id": "a8abe61",
+       "elType": "widget",
+       "settings": {
+        "html": "<div class=\"hchg-stat__num\"><span data-count=\"12\" data-suffix=\"+\">0</span></div><div class=\"hchg-stat__label\">Agencies Represented</div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "1f10938",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25
+     },
+     "elements": [
+      {
+       "id": "0999fa2",
+       "elType": "widget",
+       "settings": {
+        "html": "<div class=\"hchg-stat__num\"><span data-count=\"24\" data-suffix=\"/7\">0</span></div><div class=\"hchg-stat__label\">Duty-Line Response</div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "26ea4cc",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "structure": "20",
+    "gap": "extended",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "6509bac",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": 50
+     },
+     "elements": [
+      {
+       "id": "9ee9eee",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Fire-Service Tradition</p>",
+        "_css_classes": "hchg-eyebrow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "babec0f",
+       "elType": "widget",
+       "settings": {
+        "title": "The Bell Tolls Them Home",
+        "header_size": "h2",
+        "_css_classes": "hchg-h2"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "24cad8c",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>In the fire service, the bell once signaled the beginning and end of every alarm. When a member falls, the bell is struck three times in three rounds — the “three fives” — to mark that they have completed their tour of duty and been called home.</p>",
+        "_css_classes": "hchg-body"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "55d0301",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Our detail preserves this ceremony with a dedicated bell, a spoken tribute, and the shrouded badge — honoring a life given in service to the community.</p>",
+        "_css_classes": "hchg-body"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "729078f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": 50
+     },
+     "elements": [
+      {
+       "id": "aeac50d",
+       "elType": "widget",
+       "settings": {
+        "html": "<figure class=\"hchg-figure\"><img src=\"https://REPLACE-WITH-YOUR-SITE.com/wp-content/uploads/hchg/ceremony.jpg\" alt=\"\" loading=\"lazy\" /><figcaption class=\"hchg-badge\">Last Alarm &middot; Three Fives</figcaption></figure>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "6600f0d",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 700
+    },
+    "_css_classes": "hchg-cta",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "567f5d3",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "e64f316",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Stand the Watch With Us</p>",
+        "_css_classes": "hchg-eyebrow hchg-eyebrow--center",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "aa7dfce",
+       "elType": "widget",
+       "settings": {
+        "title": "Request Honors or Join the Detail",
+        "header_size": "h2",
+        "_css_classes": "hchg-h2",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "f17a1f8",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Whether you are arranging services for a member of the fire and EMS family, or you are a firefighter or medic called to serve on the detail, we are ready to answer.</p>",
+        "_css_classes": "hchg-cta-body",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "4458c11",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "af2e40f",
+         "elType": "column",
+         "settings": {
+          "_column_size": 100,
+          "_inline_size": null,
+          "_css_classes": "hchg-btn-row hchg-btn-row--center"
+         },
+         "elements": [
+          {
+           "id": "aa5ca49",
+           "elType": "widget",
+           "settings": {
+            "text": "Request the Honor Guard",
+            "link": {
+             "url": "/request-honors/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_css_classes": "hchg-btn-gold"
+           },
+           "elements": [],
+           "widgetType": "button"
+          },
+          {
+           "id": "09c9246",
+           "elType": "widget",
+           "settings": {
+            "text": "Speak With a Member",
+            "link": {
+             "url": "/contact/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_css_classes": "hchg-btn-ghost"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "2ce64fe",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-footer",
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "24",
+     "bottom": "32",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "4ca0938",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "ea85bb5",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "b00f1ae",
+         "elType": "column",
+         "settings": {
+          "_column_size": 40,
+          "_inline_size": 40
+         },
+         "elements": [
+          {
+           "id": "558bccd",
+           "elType": "widget",
+           "settings": {
+            "html": "<a class=\"hchg-brand\" href=\"/\" aria-label=\"Harnett County Honor Guard home\">\n  <span class=\"hchg-brand__mark\"><svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<polygon points=\"50,3 83,17 97,50 83,83 50,97 17,83 3,50 17,17\" fill=\"#17171b\" stroke=\"#c9a227\" stroke-width=\"3.5\"/>\n<polygon points=\"50,11 77,22.5 88.5,50 77,77.5 50,89 23,77.5 11.5,50 23,22.5\" fill=\"none\" stroke=\"#a5232b\" stroke-width=\"1.6\"/>\n<path d=\"M50 28l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L50 61.4l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z\" fill=\"#c9a227\"/>\n<path d=\"M50 63v18\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n<path d=\"M42 74h16\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span>\n  <span class=\"hchg-brand__text\"><strong>Harnett County</strong><span>Honor Guard</span></span>\n</a>"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "d5e6e78",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>A ceremonial detail of the Harnett County, North Carolina fire &amp; EMS community. Rendering final honors since 2004.</p>",
+            "_css_classes": "hchg-footer-blurb"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d1fab05",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": 30
+         },
+         "elements": [
+          {
+           "id": "3ccf083",
+           "elType": "widget",
+           "settings": {
+            "title": "Ceremonial Detail",
+            "header_size": "h4",
+            "_css_classes": "hchg-footer-head"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "24aec06",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Color Guard",
+              "_id": "db44bf8",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Flag Folding",
+              "_id": "641c7d4",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Last Alarm &amp; Bell",
+              "_id": "2956179",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Casket Watch",
+              "_id": "a618b9c",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "LODD Response",
+              "_id": "0fc7273",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "_css_classes": "hchg-footer-list"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "921d880",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": 30
+         },
+         "elements": [
+          {
+           "id": "d1301ba",
+           "elType": "widget",
+           "settings": {
+            "title": "The Unit",
+            "header_size": "h4",
+            "_css_classes": "hchg-footer-head"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "3ab21a9",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Our Legacy",
+              "_id": "e5e97f1",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/our-legacy/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Request Honors",
+              "_id": "6c81e67",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/request-honors/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Contact &amp; Duty Line",
+              "_id": "9f478bd",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/contact/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Join the Detail",
+              "_id": "237ff40",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/contact/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "_css_classes": "hchg-footer-list"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "048c5b1",
+       "elType": "widget",
+       "settings": {
+        "html": "<div class=\"hchg-footer__bottom\"><span>&copy; <span data-year>2026</span> Harnett County Honor Guard &middot; Buies Creek, North Carolina</span><span>Established MMIV &middot; So That Others May Live</span></div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "background_background": "classic",
+  "background_color": "#0A0A0C"
+ },
+ "metadata": {},
+ "import_settings": {}
+}

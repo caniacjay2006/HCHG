@@ -1,0 +1,457 @@
+{
+ "version": "0.4",
+ "title": "HCHG — Request Honors",
+ "type": "page",
+ "content": [
+  {
+   "id": "238a39c",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-header-wrap",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "d69a561",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5f3421b",
+       "elType": "widget",
+       "settings": {
+        "html": "<!-- ============ HCHG HEADER — edit link text/URLs below ============ -->\n<header class=\"hchg-header\" id=\"hchg-header\">\n  <div class=\"hchg-header__inner\">\n    <a class=\"hchg-brand\" href=\"/\" aria-label=\"Harnett County Honor Guard home\">\n      <span class=\"hchg-brand__mark\"><svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<polygon points=\"50,3 83,17 97,50 83,83 50,97 17,83 3,50 17,17\" fill=\"#17171b\" stroke=\"#c9a227\" stroke-width=\"3.5\"/>\n<polygon points=\"50,11 77,22.5 88.5,50 77,77.5 50,89 23,77.5 11.5,50 23,22.5\" fill=\"none\" stroke=\"#a5232b\" stroke-width=\"1.6\"/>\n<path d=\"M50 28l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L50 61.4l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z\" fill=\"#c9a227\"/>\n<path d=\"M50 63v18\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n<path d=\"M42 74h16\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span>\n      <span class=\"hchg-brand__text\"><strong>Harnett County</strong><span>Honor Guard</span></span>\n    </a>\n    <nav class=\"hchg-nav\" aria-label=\"Primary\">\n      <a href=\"/\">Home</a>\n      <a href=\"/ceremonial-detail/\">Ceremonial Detail</a>\n      <a href=\"/our-legacy/\">Our Legacy</a>\n      <a href=\"/request-honors/\" aria-current=\"page\">Request Honors</a>\n      <a href=\"/contact/\">Contact</a>\n      <a class=\"hchg-btn hchg-btn--primary\" href=\"/request-honors/\">Request the Guard</a>\n    </nav>\n    <div class=\"hchg-header__actions\">\n      <button class=\"hchg-theme-toggle\" data-theme-toggle aria-label=\"Switch color theme\"></button>\n      <button class=\"hchg-nav-toggle\" aria-label=\"Open menu\" aria-expanded=\"false\">\n        <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M3 6h18M3 12h18M3 18h18\"/></svg>\n      </button>\n    </div>\n  </div>\n</header>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "dd02f32",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 700
+    },
+    "_css_classes": "hchg-page-hero",
+    "padding": {
+     "unit": "px",
+     "top": "160",
+     "right": "24",
+     "bottom": "56",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "8e3d965",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "37d66e6",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p><a href=\"/\">Home</a> &middot; Request Honors</p>",
+        "_css_classes": "hchg-crumbs",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "7a144fc",
+       "elType": "widget",
+       "settings": {
+        "title": "Request the Honor Guard",
+        "header_size": "h1",
+        "_css_classes": "hchg-page-title",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "19c6046",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Share the details of the ceremony you are arranging. Our unit coordinator will respond promptly to confirm availability and plan the appropriate honors.</p>",
+        "_css_classes": "hchg-page-lead",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f76d28c",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1040
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "39fc286",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "29614c5",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>For an urgent <span class=\"hchg-gold\">line-of-duty death</span>, please call the duty line directly at <strong class=\"hchg-gold\">(910) 555-0104</strong> — available 24/7.</p>",
+        "_css_classes": "hchg-urgent",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "e559be2",
+       "elType": "widget",
+       "settings": {
+        "space": {
+         "unit": "px",
+         "size": 32
+        }
+       },
+       "elements": [],
+       "widgetType": "spacer"
+      },
+      {
+       "id": "adf7cbb",
+       "elType": "widget",
+       "settings": {
+        "html": "<!-- ============================================================\n     REQUEST FORM\n     This is a styled static form. To make it actually SEND email,\n     replace this whole HTML widget with a form-plugin shortcode\n     (Contact Form 7 / WPForms / Fluent Forms) using the same field\n     labels — the stylesheet already targets .hchg-form-card inputs,\n     so a plugin form dropped in here will inherit the same look.\n     ============================================================ -->\n<form class=\"hchg-form-card\" data-hchg-form>\n  <div class=\"hchg-form-grid\">\n    <div class=\"hchg-field\"><label for=\"hchg-name\">Requesting Party</label>\n      <input id=\"hchg-name\" name=\"name\" type=\"text\" placeholder=\"Your full name\" required /></div>\n    <div class=\"hchg-field\"><label for=\"hchg-agency\">Agency / Department</label>\n      <input id=\"hchg-agency\" name=\"agency\" type=\"text\" placeholder=\"Station, department, or family\" /></div>\n    <div class=\"hchg-field\"><label for=\"hchg-email\">Email</label>\n      <input id=\"hchg-email\" name=\"email\" type=\"email\" placeholder=\"you@example.com\" required /></div>\n    <div class=\"hchg-field\"><label for=\"hchg-phone\">Phone</label>\n      <input id=\"hchg-phone\" name=\"phone\" type=\"tel\" placeholder=\"(910) 555-0000\" required /></div>\n    <div class=\"hchg-field\"><label for=\"hchg-type\">Type of Honors</label>\n      <select id=\"hchg-type\" name=\"type\">\n        <option>Line-of-Duty Death (LODD)</option>\n        <option>Memorial / Funeral Service</option>\n        <option>Casket Watch / Vigil</option>\n        <option>Retirement Ceremony</option>\n        <option>Station / Memorial Dedication</option>\n        <option>Presentation of Colors</option>\n        <option>Parade / Civic Event</option>\n        <option>Other</option>\n      </select></div>\n    <div class=\"hchg-field\"><label for=\"hchg-date\">Date of Ceremony</label>\n      <input id=\"hchg-date\" name=\"date\" type=\"date\" /></div>\n    <div class=\"hchg-field hchg-field--full\"><label for=\"hchg-location\">Location</label>\n      <input id=\"hchg-location\" name=\"location\" type=\"text\" placeholder=\"Venue, address, or city\" /></div>\n    <div class=\"hchg-field hchg-field--full\"><label for=\"hchg-details\">Details of the Request</label>\n      <textarea id=\"hchg-details\" name=\"details\" placeholder=\"Tell us who we are honoring and any specific requests — flag folding, bell service, color guard, pallbearers, apparatus caisson, etc.\"></textarea></div>\n  </div>\n  <div class=\"hchg-form-actions\">\n    <button class=\"hchg-btn hchg-btn--primary\" type=\"submit\">Submit Request\n      <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg>\n    </button>\n    <a class=\"hchg-btn hchg-btn--outline\" href=\"/contact/\">Prefer to Call?</a>\n  </div>\n  <p class=\"hchg-form-note\">We honor every request with care. A member of the detail will respond\n  within 48 hours. For urgent line-of-duty requests, please call the duty line directly.</p>\n</form>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "df51bb4",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-footer",
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "24",
+     "bottom": "32",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "193a010",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "acbb0c8",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "dce253a",
+         "elType": "column",
+         "settings": {
+          "_column_size": 40,
+          "_inline_size": 40
+         },
+         "elements": [
+          {
+           "id": "c019473",
+           "elType": "widget",
+           "settings": {
+            "html": "<a class=\"hchg-brand\" href=\"/\" aria-label=\"Harnett County Honor Guard home\">\n  <span class=\"hchg-brand__mark\"><svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<polygon points=\"50,3 83,17 97,50 83,83 50,97 17,83 3,50 17,17\" fill=\"#17171b\" stroke=\"#c9a227\" stroke-width=\"3.5\"/>\n<polygon points=\"50,11 77,22.5 88.5,50 77,77.5 50,89 23,77.5 11.5,50 23,22.5\" fill=\"none\" stroke=\"#a5232b\" stroke-width=\"1.6\"/>\n<path d=\"M50 28l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L50 61.4l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z\" fill=\"#c9a227\"/>\n<path d=\"M50 63v18\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n<path d=\"M42 74h16\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span>\n  <span class=\"hchg-brand__text\"><strong>Harnett County</strong><span>Honor Guard</span></span>\n</a>"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "fcd6513",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>A ceremonial detail of the Harnett County, North Carolina fire &amp; EMS community. Rendering final honors since 2004.</p>",
+            "_css_classes": "hchg-footer-blurb"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "034167c",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": 30
+         },
+         "elements": [
+          {
+           "id": "4a2c5df",
+           "elType": "widget",
+           "settings": {
+            "title": "Ceremonial Detail",
+            "header_size": "h4",
+            "_css_classes": "hchg-footer-head"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "eb5917e",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Color Guard",
+              "_id": "e1791c9",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Flag Folding",
+              "_id": "b99018f",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Last Alarm &amp; Bell",
+              "_id": "bc43320",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Casket Watch",
+              "_id": "27ef264",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "LODD Response",
+              "_id": "8f255f1",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "_css_classes": "hchg-footer-list"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "a875316",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": 30
+         },
+         "elements": [
+          {
+           "id": "4f75905",
+           "elType": "widget",
+           "settings": {
+            "title": "The Unit",
+            "header_size": "h4",
+            "_css_classes": "hchg-footer-head"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "f652fce",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Our Legacy",
+              "_id": "653fcbc",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/our-legacy/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Request Honors",
+              "_id": "5d1674c",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/request-honors/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Contact &amp; Duty Line",
+              "_id": "6ffb613",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/contact/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Join the Detail",
+              "_id": "54fac8c",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/contact/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "_css_classes": "hchg-footer-list"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "a8bb948",
+       "elType": "widget",
+       "settings": {
+        "html": "<div class=\"hchg-footer__bottom\"><span>&copy; <span data-year>2026</span> Harnett County Honor Guard &middot; Buies Creek, North Carolina</span><span>Established MMIV &middot; So That Others May Live</span></div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "background_background": "classic",
+  "background_color": "#0A0A0C"
+ },
+ "metadata": {},
+ "import_settings": {}
+}

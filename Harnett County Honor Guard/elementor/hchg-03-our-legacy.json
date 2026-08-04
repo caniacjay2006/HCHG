@@ -1,0 +1,730 @@
+{
+ "version": "0.4",
+ "title": "HCHG — Our Legacy",
+ "type": "page",
+ "content": [
+  {
+   "id": "54a5102",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-header-wrap",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "db44d48",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "8d0cc83",
+       "elType": "widget",
+       "settings": {
+        "html": "<!-- ============ HCHG HEADER — edit link text/URLs below ============ -->\n<header class=\"hchg-header\" id=\"hchg-header\">\n  <div class=\"hchg-header__inner\">\n    <a class=\"hchg-brand\" href=\"/\" aria-label=\"Harnett County Honor Guard home\">\n      <span class=\"hchg-brand__mark\"><svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<polygon points=\"50,3 83,17 97,50 83,83 50,97 17,83 3,50 17,17\" fill=\"#17171b\" stroke=\"#c9a227\" stroke-width=\"3.5\"/>\n<polygon points=\"50,11 77,22.5 88.5,50 77,77.5 50,89 23,77.5 11.5,50 23,22.5\" fill=\"none\" stroke=\"#a5232b\" stroke-width=\"1.6\"/>\n<path d=\"M50 28l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L50 61.4l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z\" fill=\"#c9a227\"/>\n<path d=\"M50 63v18\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n<path d=\"M42 74h16\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span>\n      <span class=\"hchg-brand__text\"><strong>Harnett County</strong><span>Honor Guard</span></span>\n    </a>\n    <nav class=\"hchg-nav\" aria-label=\"Primary\">\n      <a href=\"/\">Home</a>\n      <a href=\"/ceremonial-detail/\">Ceremonial Detail</a>\n      <a href=\"/our-legacy/\" aria-current=\"page\">Our Legacy</a>\n      <a href=\"/request-honors/\">Request Honors</a>\n      <a href=\"/contact/\">Contact</a>\n      <a class=\"hchg-btn hchg-btn--primary\" href=\"/request-honors/\">Request the Guard</a>\n    </nav>\n    <div class=\"hchg-header__actions\">\n      <button class=\"hchg-theme-toggle\" data-theme-toggle aria-label=\"Switch color theme\"></button>\n      <button class=\"hchg-nav-toggle\" aria-label=\"Open menu\" aria-expanded=\"false\">\n        <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M3 6h18M3 12h18M3 18h18\"/></svg>\n      </button>\n    </div>\n  </div>\n</header>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7396d90",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 700
+    },
+    "_css_classes": "hchg-page-hero",
+    "padding": {
+     "unit": "px",
+     "top": "160",
+     "right": "24",
+     "bottom": "56",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c9bcc87",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "49d2002",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p><a href=\"/\">Home</a> &middot; Our Legacy</p>",
+        "_css_classes": "hchg-crumbs",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "603c652",
+       "elType": "widget",
+       "settings": {
+        "title": "A Legacy of Honor",
+        "header_size": "h1",
+        "_css_classes": "hchg-page-title",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "ee29cd7",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>For two decades, the Harnett County Honor Guard has stood the watch — a promise kept to those who serve the community in fire and EMS.</p>",
+        "_css_classes": "hchg-page-lead",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4ced7a5",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "structure": "20",
+    "gap": "extended",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "e52c4b6",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": 50
+     },
+     "elements": [
+      {
+       "id": "99823e1",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Established MMIV &middot; 2004</p>",
+        "_css_classes": "hchg-eyebrow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "7192936",
+       "elType": "widget",
+       "settings": {
+        "title": "Born of Brotherhood",
+        "header_size": "h2",
+        "_css_classes": "hchg-h2"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "3973e98",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>The Harnett County Honor Guard was formed in 2004 by a small group of firefighters and medics who believed that every member of the service deserved to be honored with tradition, precision, and respect. What began as a handful of volunteers has become a trained ceremonial detail representing agencies across the county.</p>",
+        "_css_classes": "hchg-body"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "dcf4f85",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Our badge tells the story: the outline of Harnett County cradling the national colors, the maltese cross of the fire service, and the star of life of emergency medicine — bound together beneath a shield of gold.</p>",
+        "_css_classes": "hchg-body"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "b7f52cd",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": 50
+     },
+     "elements": [
+      {
+       "id": "1533e7c",
+       "elType": "widget",
+       "settings": {
+        "html": "<figure class=\"hchg-figure\"><img src=\"https://REPLACE-WITH-YOUR-SITE.com/wp-content/uploads/hchg/badge-ref.jpg\" alt=\"\" loading=\"lazy\" /><figcaption class=\"hchg-badge\">The Unit Badge &middot; Est. 2004</figcaption></figure>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "df807eb",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1040
+    },
+    "_css_classes": "hchg-band",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c70e3a6",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "_css_classes": "hchg-timeline"
+     },
+     "elements": [
+      {
+       "id": "31eff08",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Standing the Watch</p>",
+        "_css_classes": "hchg-eyebrow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "0a5782a",
+       "elType": "widget",
+       "settings": {
+        "title": "Two Decades of Service",
+        "header_size": "h2",
+        "_css_classes": "hchg-h2"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5454656",
+       "elType": "widget",
+       "settings": {
+        "space": {
+         "unit": "px",
+         "size": 48
+        }
+       },
+       "elements": [],
+       "widgetType": "spacer"
+      },
+      {
+       "id": "020580c",
+       "elType": "widget",
+       "settings": {
+        "editor": "<div class=\"hchg-tl-year\">2004</div><h3>The Guard is Formed</h3><p>Charter members from Harnett County fire and EMS agencies establish the unit, adopting the creed and the county badge that still identify the detail today.</p>",
+        "_css_classes": "hchg-tl-item"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "a36c77c",
+       "elType": "widget",
+       "settings": {
+        "editor": "<div class=\"hchg-tl-year\">2008</div><h3>Regional Recognition</h3><p>The detail begins responding to mutual-aid requests, rendering honors alongside neighboring departments across central North Carolina.</p>",
+        "_css_classes": "hchg-tl-item"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "3fa4c8b",
+       "elType": "widget",
+       "settings": {
+        "editor": "<div class=\"hchg-tl-year\">2014</div><h3>Standardized Protocol</h3><p>Formal adoption of national flag-code and fire-service funeral protocol, with regular drill and training for all members of the detail.</p>",
+        "_css_classes": "hchg-tl-item"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "b08c066",
+       "elType": "widget",
+       "settings": {
+        "editor": "<div class=\"hchg-tl-year\">2019</div><h3>Fifteen Years Strong</h3><p>The unit marks fifteen years of service, having rendered honors at hundreds of ceremonies, memorials, and community observances.</p>",
+        "_css_classes": "hchg-tl-item"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "476e706",
+       "elType": "widget",
+       "settings": {
+        "editor": "<div class=\"hchg-tl-year\">Today</div><h3>The Watch Continues</h3><p>A trained, ready detail representing more than a dozen agencies — answering the call whenever final honors are due.</p>",
+        "_css_classes": "hchg-tl-item"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "6947c11",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 700
+    },
+    "_css_classes": "hchg-cta",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "239e8e2",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "066ce6e",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Carry the Tradition</p>",
+        "_css_classes": "hchg-eyebrow hchg-eyebrow--center",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "18edc55",
+       "elType": "widget",
+       "settings": {
+        "title": "Join the Detail",
+        "header_size": "h2",
+        "_css_classes": "hchg-h2",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5c73013",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Active firefighters and EMS personnel in Harnett County are invited to stand with us. Training is provided; the commitment is to honor.</p>",
+        "_css_classes": "hchg-cta-body",
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "4c59857",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "12d2e38",
+         "elType": "column",
+         "settings": {
+          "_column_size": 100,
+          "_inline_size": null,
+          "_css_classes": "hchg-btn-row hchg-btn-row--center"
+         },
+         "elements": [
+          {
+           "id": "15430d9",
+           "elType": "widget",
+           "settings": {
+            "text": "Inquire About Membership",
+            "link": {
+             "url": "/contact/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_css_classes": "hchg-btn-gold"
+           },
+           "elements": [],
+           "widgetType": "button"
+          },
+          {
+           "id": "7d8dc68",
+           "elType": "widget",
+           "settings": {
+            "text": "See What We Do",
+            "link": {
+             "url": "/ceremonial-detail/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_css_classes": "hchg-btn-ghost"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "6274559",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-footer",
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "24",
+     "bottom": "32",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "85e5a0f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "3468633",
+       "elType": "section",
+       "settings": {
+        "content_width": {
+         "unit": "px",
+         "size": 1280
+        },
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "2fed41d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 40,
+          "_inline_size": 40
+         },
+         "elements": [
+          {
+           "id": "2a8542a",
+           "elType": "widget",
+           "settings": {
+            "html": "<a class=\"hchg-brand\" href=\"/\" aria-label=\"Harnett County Honor Guard home\">\n  <span class=\"hchg-brand__mark\"><svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<polygon points=\"50,3 83,17 97,50 83,83 50,97 17,83 3,50 17,17\" fill=\"#17171b\" stroke=\"#c9a227\" stroke-width=\"3.5\"/>\n<polygon points=\"50,11 77,22.5 88.5,50 77,77.5 50,89 23,77.5 11.5,50 23,22.5\" fill=\"none\" stroke=\"#a5232b\" stroke-width=\"1.6\"/>\n<path d=\"M50 28l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L50 61.4l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z\" fill=\"#c9a227\"/>\n<path d=\"M50 63v18\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n<path d=\"M42 74h16\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span>\n  <span class=\"hchg-brand__text\"><strong>Harnett County</strong><span>Honor Guard</span></span>\n</a>"
+           },
+           "elements": [],
+           "widgetType": "html"
+          },
+          {
+           "id": "cadd3d1",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>A ceremonial detail of the Harnett County, North Carolina fire &amp; EMS community. Rendering final honors since 2004.</p>",
+            "_css_classes": "hchg-footer-blurb"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "3bd8eb2",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": 30
+         },
+         "elements": [
+          {
+           "id": "73bc8e4",
+           "elType": "widget",
+           "settings": {
+            "title": "Ceremonial Detail",
+            "header_size": "h4",
+            "_css_classes": "hchg-footer-head"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "de1e001",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Color Guard",
+              "_id": "423431b",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Flag Folding",
+              "_id": "1db99ac",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Last Alarm &amp; Bell",
+              "_id": "b306e61",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Casket Watch",
+              "_id": "c4b3d1b",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "LODD Response",
+              "_id": "0883a3f",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/ceremonial-detail/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "_css_classes": "hchg-footer-list"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "0561be8",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": 30
+         },
+         "elements": [
+          {
+           "id": "0797c61",
+           "elType": "widget",
+           "settings": {
+            "title": "The Unit",
+            "header_size": "h4",
+            "_css_classes": "hchg-footer-head"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "912dd96",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Our Legacy",
+              "_id": "e84ed49",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/our-legacy/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Request Honors",
+              "_id": "a9ef82e",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/request-honors/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Contact &amp; Duty Line",
+              "_id": "822dd98",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/contact/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Join the Detail",
+              "_id": "994a37f",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "/contact/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "_css_classes": "hchg-footer-list"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "f64306a",
+       "elType": "widget",
+       "settings": {
+        "html": "<div class=\"hchg-footer__bottom\"><span>&copy; <span data-year>2026</span> Harnett County Honor Guard &middot; Buies Creek, North Carolina</span><span>Established MMIV &middot; So That Others May Live</span></div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "background_background": "classic",
+  "background_color": "#0A0A0C"
+ },
+ "metadata": {},
+ "import_settings": {}
+}

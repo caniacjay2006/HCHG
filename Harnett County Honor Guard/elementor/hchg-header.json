@@ -1,0 +1,53 @@
+{
+ "version": "0.4",
+ "title": "HCHG Header",
+ "type": "section",
+ "content": [
+  {
+   "id": "7f33a64",
+   "elType": "section",
+   "settings": {
+    "content_width": {
+     "unit": "px",
+     "size": 1280
+    },
+    "_css_classes": "hchg-header-wrap",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "2bd31c1",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "dea4d1f",
+       "elType": "widget",
+       "settings": {
+        "html": "<!-- ============ HCHG HEADER — edit link text/URLs below ============ -->\n<header class=\"hchg-header\" id=\"hchg-header\">\n  <div class=\"hchg-header__inner\">\n    <a class=\"hchg-brand\" href=\"/\" aria-label=\"Harnett County Honor Guard home\">\n      <span class=\"hchg-brand__mark\"><svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<polygon points=\"50,3 83,17 97,50 83,83 50,97 17,83 3,50 17,17\" fill=\"#17171b\" stroke=\"#c9a227\" stroke-width=\"3.5\"/>\n<polygon points=\"50,11 77,22.5 88.5,50 77,77.5 50,89 23,77.5 11.5,50 23,22.5\" fill=\"none\" stroke=\"#a5232b\" stroke-width=\"1.6\"/>\n<path d=\"M50 28l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L50 61.4l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z\" fill=\"#c9a227\"/>\n<path d=\"M50 63v18\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n<path d=\"M42 74h16\" stroke=\"#c9a227\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span>\n      <span class=\"hchg-brand__text\"><strong>Harnett County</strong><span>Honor Guard</span></span>\n    </a>\n    <nav class=\"hchg-nav\" aria-label=\"Primary\">\n      <a href=\"/\" aria-current=\"page\">Home</a>\n      <a href=\"/ceremonial-detail/\">Ceremonial Detail</a>\n      <a href=\"/our-legacy/\">Our Legacy</a>\n      <a href=\"/request-honors/\">Request Honors</a>\n      <a href=\"/contact/\">Contact</a>\n      <a class=\"hchg-btn hchg-btn--primary\" href=\"/request-honors/\">Request the Guard</a>\n    </nav>\n    <div class=\"hchg-header__actions\">\n      <button class=\"hchg-theme-toggle\" data-theme-toggle aria-label=\"Switch color theme\"></button>\n      <button class=\"hchg-nav-toggle\" aria-label=\"Open menu\" aria-expanded=\"false\">\n        <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M3 6h18M3 12h18M3 18h18\"/></svg>\n      </button>\n    </div>\n  </div>\n</header>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": [],
+ "metadata": {},
+ "import_settings": {}
+}
